@@ -55,7 +55,7 @@
   },
   "overrides": {
     "@ethersproject/providers": {
-      "ws": "^8.21.0"
+      "ws": "^8.23.0"
     },
     "elliptic": "^6.6.1",
     "@truffle/dashboard-message-bus-client": {
@@ -78,7 +78,7 @@
     },
     "request": {
       "form-data@>=2.3.3 <3.0.0": "^2.5.6",
-      "qs@>=6.5.5 <7.0.0": "^6.16.0"
+      "qs@>=6.5.5 <7.0.0": "^6.16.1"
     },
     "@truffle/codec": {
       "semver@>=7.3.7 <8.0.0": "^7.5.2"
@@ -87,7 +87,10 @@
       "semver@>=7.3.7 <8.0.0": "^7.5.2"
     },
     "@trufflesuite/uws-js-unofficial": {
-      "ws@>=8.2.3 <9.0.0": "^8.21.0"
+      "ws@>=8.2.3 <9.0.0": "^8.23.0"
+    },
+    "eth-lib": {
+      "ws@>=3.0.0 <6.0.0": "^5.2.8"
     },
     "@ew-did-registry/keys": {
       "bn.js@>=5.2.1 <6.0.0": "^5.2.3"
