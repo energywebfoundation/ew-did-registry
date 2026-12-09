@@ -39,7 +39,10 @@
     "webpack-merge": "^5.8.0"
   },
   "overrides": {
-    "elliptic": "^6.6.1"
+    "elliptic": "^6.6.1",
+    "ethers": {
+      "ws": "^8.23.0"
+    }
   },
   "homepage": "https://github.com/energywebfoundation/ew-did-registry#readme",
   "bugs": {
